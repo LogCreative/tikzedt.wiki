@@ -1,4 +1,4 @@
-## Update log
+# Update log
 
 master
 -------
