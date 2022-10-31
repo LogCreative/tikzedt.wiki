@@ -14,3 +14,8 @@ develop
 5. Use .NET Upgrade Assistant to upgrade tikzedt csproj.
 6. PDFLibNET doesn't have a .NET 6 version yet.
 7. WPF Apps may not run on macOS machines, see https://github.com/dotnet/wpf/issues/48, waiting for some alternatives.
+
+maui
+----
+> macOS environment has been set up.
+> try to use MAUI framework and rewrite the frontend interface.
